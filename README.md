@@ -1,2 +1,1 @@
-# responsivepage
-pagina responsiva tarea 1
+# week2-rd-responsive-hw-starter
